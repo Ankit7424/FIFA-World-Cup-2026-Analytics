@@ -31,18 +31,21 @@ build interactive dashboards for actionable insights.
 
 ## 📂 Project Structure
 
-FIFA-World-Cup-2026-Analytics
+FIFA-World-Cup-2026-Analytics/
 │
-├── Dataset
+├── Dataset/
 │   └── matches_cleaned.xlsx
 │
-├── SQL
+├── Python/
+│   └── fifa_analysis.ipynb
+│
+├── SQL/
 │   └── SQLQueryfifa.sql
 │
-├── POWERBI
+├── POWERBI/
 │   └── FIFA_World_Cup_2026_Analytics.pbix
 │
-├── Images
+├── Images/
 │   ├── Executive_Dashboard.png
 │   ├── Team_Analysis.png
 │   ├── Match_Insights.png
